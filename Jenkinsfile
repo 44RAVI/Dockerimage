@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "naveen04jan/my-python-app3"
+        DOCKER_IMAGE = "ravikumargv4/jenkins_docker"
         DOCKER_TAG = "latest"
     }
 
